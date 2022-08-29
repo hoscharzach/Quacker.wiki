@@ -5,70 +5,67 @@
 ### Sign Up
 
 * As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
-  * When I'm on the `/signup` page:
-    * I would like to be able to enter my email, username, and preferred password on a clearly laid out form.
-    * I would like the website to log me in upon successful completion of the sign-up form.
-      * So that I can seamlessly access the site's functionality
+  * When I'm on the `/` page:
+    * I would like to be able to enter my email, username, and password to create an account.
+    * I would like the website to log me in upon successful signup.
+      * So that I can seamlessly access my feed
   * When I enter invalid data on the sign-up form:
-    * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
-    * So that I can try again without needing to refill forms I entered valid data into.
+    * I would like the website to let me know about failed validations so that I can correct them and try again.
 
 ### Log in
 
 * As a registered and unauthorized user, I want to be able to log in to the website via a log-in form.
-  * When I'm on the `/login` page:
-    * I would like to be able to enter my email and password on a clearly laid out form.
-    * I would like the website to log me in upon successful completion of the lob-up form.
-      * So that I can seamlessly access the site's functionality
+  * When I'm on the `/` page and not logged in:
+    * I would like to be able to enter my email and password
+    * I would like the website to log me in upon successful validation.
+      * So that I can access the site's functionality
   * When I enter invalid data on the log-up form:
-    * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
-      * So that I can try again without needing to refill forms I entered valid data into.
+    * I would like the website to let me know about failed validations so that I can correct them and try again
 
 ### Demo User
 
-* As an unregistered and unauthorized user, I would like an easy to find and clear button on both the `/signup` and `/login` pages to allow me to visit the site as a guest without signing up or logging in.
-  * When I'm on either the `/signup` or `/login` pages:
-    * I can click on a Demo User button to log me in and allow me access as a normal user.
+* As an unregistered and unauthorized user, I would like to test the site easily with a demo user button on the landing page
+  * When I'm on '/':
+    * I can click on a Demo User button to log me in and allow me access to the website
       * So that I can test the site's features and functionality without needing to stop and enter credentials.
 
 ### Log Out
 
 * As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
   * While on any page of the site:
-    * I can log out of my account and be redirected to a page displaying recent FauxTweets.
-      * So that I can easily log out to keep my information secure.
+    * I can log out of my account securely at the click of a button.
 
-## FauxTweets
+## Quacks
 
-### Create FauxTweets
+### Create quacks
 
-* As a logged in user, I want to be able to post new FauxTweets.
-  * When I'm on the `/new-fauxtweet` page:
-    * I can write and submit a new FauxTweet.
-      * So that I can share my thoughts and memes with my friends.
+* As a logged in user, I want to be able to post new quacks.
+  * When I'm on the `/home` page:
+    * I can write and submit a new quack.
+      * So that I can share cute pictures of waterfowl
 
-### Viewing FauxTweets
+### Viewing quacks
 
-* As a logged in _or_ logged out user, I want to be able to view a selection of the most recent FauxTweets.
-  * When I'm on the `/fauxtweets` page:
-    * I can view the ten most recently posted FauxTweets.
-      * So that I can read and interact with the thoughts and memes of my friends.
+* As a logged in user, I want to be able to view a selection of the most recent quacks.
+  * When I'm on the `/home` page:
+    * I can view the most recently posted quacks .
+      * So that I can see and interact with pictures of waterfowl.
 
-* As a logged in _or_ logged out user, I want to be able to view a specific FauxTweet and its associated FauxComments and FauxLikes.
-  * When I'm on the `/fauxtweets/:id` page:
-    * I can view the content of the FauxTweet, as well as the associated FauxComments and FauxLikes.
-      * So that I can read and interact with the thoughts and memes of my friends, and add my own thoughts and memes in the FauxComments.
+* As a logged in user, I want to be able to view a specific quack and its associated comments.
+  * When I'm on the `/username/quack/:quackid` page:
+    * I can view the content of the quack, as well as the associated replies.
+      * So that I can see and interact with talk about waterfowl and share my own thoughts/pictures.
 
-### Updating FauxTweets
+### Updating quacks
 
-* As a logged in user, I want to be able to edit my FauxTweets by clicking an Edit button associated with the FauxTweet anywhere that FauxTweet appears.
-  * When I'm on the `/fauxtweets`, `/fauxtweets/:id`, or `/users/:id/fauxtweets` pages:
-    * I can click "Edit" to make permanent changes to FauxTweets I have posted.
-      * So that I can fix any errors I make in my FauxTweets.
+* As a logged in user, I want to be able to edit my quacks by clicking an edit button associated with the quack.
+  * When I'm on the `/:myusername` or `/myusername/quacks/:id` pages
+    * I can click an ellipsis modal to access an edit button to make permanent changes to quacks I have posted.
+      * So that I can fix any errors or update important information
 
-### Deleting FauxTweets
+### Deleting quacks
 
-* As a logged in user, I want to be able to delete my FauxTweets by clicking a Delete button associated with the FauxTweet anywhere that FauxTweet appears.
-  * When I'm on the `/fauxtweets`, `/fauxtweets/:id`, or `/users/:id/fauxtweets` pages:
-    * I can click "Delete" to permanently delete a FauxTweet I have posted.
-      * So that when I realize I shouldn't have publicly said something, I can easily remove it.
+* As a logged in user, I want to be able to delete my quacks by clicking a delete button associated it
+  * When I'm on the `/:myusername` or `/:myusername/quacks/:id` pages:
+    * I can click an ellipsis to drop down a modal and click a delete button to permanently delete a quack I have posted.
+      * So that if I post something other than a duck or a duck fact I can delete it
