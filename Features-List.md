@@ -1,6 +1,6 @@
 # MVP Features
 
-## Quacks
+## Quacks (tweets)
 * authenticated users can post quacks
 * account owner can edit the quack (features even twitter itself doesn't have!)
 * quack creator can add images to it
