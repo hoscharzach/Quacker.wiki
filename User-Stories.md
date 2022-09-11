@@ -59,13 +59,13 @@
 ### Updating quacks
 
 * As a logged in user, I want to be able to edit my quacks by clicking an edit button associated with the quack.
-  * When I'm on the `/:myusername` or `/myusername/quacks/:id` pages
-    * I can click an ellipsis modal to access an edit button to make permanent changes to quacks I have posted.
+  * When I see my post in the feed
+    * I can click an edit button to access an edit modal to make permanent changes to quacks I have posted.
       * So that I can fix any errors or update important information
 
 ### Deleting quacks
 
 * As a logged in user, I want to be able to delete my quacks by clicking a delete button associated it
-  * When I'm on the `/:myusername` or `/:myusername/quacks/:id` pages:
-    * I can click an ellipsis to drop down a modal and click a delete button to permanently delete a quack I have posted.
+  * When I see one of my posts on the website:
+    * I can click a delete button to permanently delete a quack I have posted.
       * So that if I post something other than a duck or a duck fact I can delete it
