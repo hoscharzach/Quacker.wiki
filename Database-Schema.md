@@ -1,1 +1,1 @@
-![Quacker database schema](https://res.cloudinary.com/dpjpitop6/image/upload/v1661815859/QuackerAutoArranged_el2rej.png)
+![Quacker database schema](https://res.cloudinary.com/dpjpitop6/image/upload/v1662936246/latestdbdiagram_yphlot.png)
